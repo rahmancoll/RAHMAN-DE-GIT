@@ -1,0 +1,31 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# 编译中间产物（任意目录层级）
+*.obj
+*.obj.*
+*.pdb
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+*.tlog
+*.log
+*.recipe
+*.lastbuildstate
+*.FileListAbsolute.txt
+*.asm
+*.res
+*.lib
+*.exp
+*.exe
+*.dll
+
+# 备份压缩包
+*.zip
+*.rar
+*.7z
+# 运行时生成的排行榜数据
+x64/Debug/ranking.txt
